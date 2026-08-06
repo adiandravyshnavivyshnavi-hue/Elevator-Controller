@@ -1,0 +1,7 @@
+Time (ns)	Target Floor	Current Floor	Direction
+20	3	0	Idle
+30	3	1	Up
+40	3	2	Up
+50	3	3	Stop
+80	1	2	Down
+90	1	1	Stop
